@@ -2,77 +2,121 @@
 
 ### Share Code. Help Friends. Learn Together.
 
-My Code Notes is a simple web-based platform designed to make sharing code between computers easier, especially in college computer labs.
+My Code Notes is a simple web application built to make sharing code between different computers easier, especially during college lab sessions.
 
 ## 📌 The Problem
 
-During college lab sessions, students often need to share their programs and code snippets with classmates using different computers.
+During college lab sessions, students often need to share programs and code with their classmates using different computers.
 
 Usually, this involves:
-- Logging into personal WhatsApp or email accounts on shared lab computers.
+- Logging into personal WhatsApp or email accounts on shared computers.
 - Sending files or copying code through external applications.
-- Spending unnecessary time transferring code between systems.
-- Facing privacy and security concerns when using personal accounts on shared computers.
+- Spending unnecessary time transferring code.
+- Facing privacy concerns when accessing personal accounts on lab systems.
 
-This creates inconvenience, especially when students want to help their friends, exchange programs or work together during lab sessions.
+This creates inconvenience when students want to help friends, exchange programs or work together during practical sessions.
 
 ## 💡 The Solution
 
-**My Code Notes** solves this problem by providing a simple way to save and share code through a unique link.
+**My Code Notes** provides a simple way to save and share code using a unique link.
 
-Instead of logging into WhatsApp or email, students can save their code under a short name and access it from another computer using the generated link.
+Instead of logging into WhatsApp or email, students can save their code under a short name and access it from another computer through a link.
 
-The goal is not just to simplify code sharing but also to encourage peer-to-peer learning, collaboration and knowledge sharing among students.
+The main idea is to encourage peer-to-peer learning, collaboration and knowledge sharing among students.
+
+
+
+https://github.com/user-attachments/assets/6bbf902f-9402-46b9-809c-cbe253b7e426
+
+
+
+## ⚙️ How It Works
+
+Using My Code Notes is simple:
+
+**Step 1 – Save Your Code**
+
+Open the website and enter your code or content in the provided text area.
+
+**Step 2 – Give It a Name**
+
+Choose a short and memorable name for your saved content.
+
+**Step 3 – Generate a Shareable Link**
+
+Save the content and get a unique link that can be shared with your classmates.
+
+**Step 4 – Open It on Another Computer**
+
+Open the generated link on another computer to access the saved content.
+
+**Step 5 – Copy and Use**
+
+Copy the shared content with a single click and use it during your lab session.
+
+**Step 6 – Protect Your Content**
+
+Editing and deleting operations are protected by a passcode to prevent unauthorised changes.
+
+## 🔄 How the Website Works Behind the Scenes
+
+The application uses a serverless architecture.
+
+1. The user enters content through the website interface.
+2. JavaScript handles user interactions and communicates with the backend.
+3. Cloudflare Workers processes the requests.
+4. Workers KV stores the saved content in cloud storage.
+5. When someone opens a shared link, the application retrieves the corresponding content from Workers KV.
+6. The content is displayed on the website, allowing the user to copy it.
+
+This allows students to access their shared content from different computers without transferring files manually.
 
 ## 🚀 Key Features
 
-- **Save Code:** Store code snippets under a short and memorable name.
+- **Save Content:** Store code and text under a short name.
 - **Easy Sharing:** Access saved content from different computers using a link.
-- **One-Click Copy:** Copy shared code instantly.
-- **Passcode Protection:** Protect editing and deleting operations with a passcode.
+- **One-Click Copy:** Copy content instantly.
+- **Passcode Protection:** Protect editing and deleting operations.
 - **Simple Interface:** Easy to use without unnecessary steps.
 
 ## 🛠️ Technologies Used
 
-- **JavaScript** – Application functionality.
+- **JavaScript** – Frontend functionality and application logic.
 - **Cloudflare Workers** – Serverless backend.
 - **Cloudflare Workers KV** – Cloud-based data storage.
 - **AI Assistant** – Used as a development aid for understanding and improving parts of the implementation.
 
 ## 🤝 How It Helps Students
 
-My Code Notes is designed with college students in mind.
-
 - Makes sharing programs during lab sessions easier.
-- Helps friends exchange code without logging into personal accounts.
-- Encourages students to help each other solve programming problems.
-- Supports collaborative learning and knowledge sharing.
-- Saves time during practical sessions.
-
-## 🎯 Project Vision
-
-The vision behind My Code Notes is simple: make sharing knowledge as easy as sharing a link.
-
-A student can share a program, another student can learn from it, and friends can help each other improve their work.
-
-It's a small step towards making everyday college lab activities easier and more collaborative.
+- Reduces the need to log into personal accounts on shared computers.
+- Helps friends exchange programs and ideas.
+- Encourages peer-to-peer learning.
+- Makes collaborative learning more convenient.
 
 ## 🔮 Future Improvements
-
-Some features that could make the platform more useful:
 
 - QR code-based sharing.
 - Group workspaces for classmates.
 - Code version history.
 - Comments and suggestions.
-- Code categorisation by programming language.
+- Content categorisation.
 - Automatic link expiration.
 
-## 👨‍💻 Project
+## 👨‍💻 Project Information
 
-**Project Name:** My Code Notes  
-**Category:** Web Development / Student Productivity  
-**Purpose:** Simple code sharing and peer-to-peer learning.
+| Details | Description |
+|---|---|
+| Project Name | My Code Notes |
+| Category | Web Development |
+| Purpose | Easy Code Sharing |
+| Backend | Cloudflare Workers |
+| Storage | Cloudflare Workers KV |
+| Language | JavaScript |
+
+## 📜 License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
 
